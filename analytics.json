@@ -1,0 +1,37 @@
+{
+  "capturedAt": "2026-12-11",
+  "platforms": {
+    "youtube": {
+      "followers": 18,
+      "views": 18,
+      "likes": 1,
+      "added": null,
+      "asOf": null,
+      "status": "Cached / quota"
+    },
+    "instagram": {
+      "followers": 163,
+      "views": 0,
+      "likes": 0,
+      "added": null,
+      "asOf": "2026-12-11T12:28:50.640429Z",
+      "status": "Reported by API"
+    },
+    "facebook": {
+      "followers": null,
+      "views": null,
+      "likes": null,
+      "added": null,
+      "asOf": null,
+      "status": "Page access required"
+    },
+    "x": {
+      "followers": null,
+      "views": null,
+      "likes": null,
+      "added": null,
+      "asOf": null,
+      "status": "Free quota exhausted"
+    }
+  }
+}
