@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T12:32:18.742201Z",
+  "capturedAt": "2026-12-11T13:18:59.305289Z",
   "platforms": {
     "youtube": {
       "followers": 18,
@@ -7,14 +7,14 @@
       "likes": 1,
       "added": null,
       "asOf": null,
-      "status": "Cached / quota"
+      "status": "Cached / quota / stale"
     },
     "instagram": {
       "followers": 163,
-      "views": 1,
-      "likes": 0,
+      "views": 7,
+      "likes": 1,
       "added": 0,
-      "asOf": "2026-12-11T12:32:18.742201Z",
+      "asOf": "2026-12-11T13:18:59.305289Z",
       "status": "Reported by API"
     },
     "facebook": {
@@ -31,7 +31,7 @@
       "likes": null,
       "added": null,
       "asOf": null,
-      "status": "Free quota exhausted"
+      "status": "Free quota exhausted / stale"
     }
   },
   "baseline": {
