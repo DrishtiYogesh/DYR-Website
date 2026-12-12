@@ -1,13 +1,14 @@
 {
-  "capturedAt": "2026-12-12T07:19:00.196584Z",
+  "capturedAt": "2026-12-12T07:55:26.8906228Z",
   "platforms": {
     "youtube": {
-      "followers": 18,
-      "views": 18,
-      "likes": 1,
-      "added": null,
-      "asOf": null,
-      "status": "Cached / quota / stale"
+      "followers": 23,
+      "views": 284,
+      "likes": null,
+      "added": 5,
+      "asOf": "2026-12-12T07:55:26.8906228Z",
+      "status": "Direct YouTube Data API / channel lifetime views",
+      "videoCount": 11
     },
     "instagram": {
       "followers": 163,
